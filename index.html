@@ -52,11 +52,9 @@ footer{margin-top:64px;padding-bottom:40px}
 .chips img{background:#fafafa;border-radius:9px;padding:3px}
 .about{text-align:center;margin-top:64px}.about img{width:min(280px,70%)}
 </style>
-<link rel="canonical" href="https://2math0.github.io/portoflio/">
-<meta property="og:url" content="https://2math0.github.io/portoflio/">
-<meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Thomas Meshail", "jobTitle": "Flutter Developer", "email": "thomas.meshail@gmail.com", "url": "https://2math0.github.io/portoflio/", "address": {"@type": "PostalAddress", "addressLocality": "Cairo", "addressCountry": "EG"}, "knowsAbout": ["Flutter", "Dart", "NestJS", "Arabic right-to-left", "Accessibility"], "sameAs": ["https://github.com/2Math0", "https://www.linkedin.com/in/thomas-meshail/", "https://pub.dev/packages/boolean_validation"]}</script>
-<meta property="og:image" content="https://2math0.github.io/portoflio/images/photo.webp">
+<link rel="canonical" href="https://2math0.github.io/portfolio/">
+<meta property="og:url" content="https://2math0.github.io/portfolio/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Thomas Meshail", "jobTitle": "Flutter Developer", "email": "thomas.meshail@gmail.com", "url": "https://2math0.github.io/portfolio/", "address": {"@type": "PostalAddress", "addressLocality": "Cairo", "addressCountry": "EG"}, "knowsAbout": ["Flutter", "Dart", "NestJS", "Arabic right-to-left", "Accessibility"], "sameAs": ["https://github.com/2Math0", "https://www.linkedin.com/in/thomas-meshail/", "https://pub.dev/packages/boolean_validation"]}</script>
 <style>.wrap{max-width:900px}.hero .wrap{display:block;padding-top:48px}.hero{min-height:80vh}
 .role{font-size:22px;margin:8px 0}.cta{display:flex;flex-wrap:wrap;gap:10px}.btn{background:#fafafa;color:#09090b;border-radius:14px;padding:10px 20px;text-decoration:none;font-weight:600}.btn.alt{background:#27272a;color:#fafafa}
 .stats{display:flex;flex-wrap:wrap;gap:28px;list-style:none;padding:0;color:#a1a1aa;font-size:13px}.stats b{display:block;font-size:30px;color:#fafafa}
@@ -65,24 +63,73 @@ section[aria-labelledby=work]{display:block}.work{margin-bottom:16px}
 .ic{width:28px;height:28px;fill:none;stroke:#fafafa;stroke-width:1.8;stroke-linejoin:round;margin-right:12px;vertical-align:-4px}
 h2.in .ic path{stroke-dasharray:120;animation:draw 1.2s both}@keyframes draw{from{stroke-dashoffset:120}}
 #load{position:fixed;top:0;left:0;right:0;height:3px;background:#fafafa;transform-origin:left;transform:scaleX(0);z-index:10}
-#me{position:fixed;bottom:0;left:calc(100vw - 210px);width:190px;height:290px;z-index:6;cursor:pointer;transition:left 1.3s linear}
-.sit{display:block;width:min(260px,70%);margin:24px auto}main{padding-bottom:200px}
-@media(max-width:700px){#me{width:84px;height:128px;left:calc(100vw - 92px)}nav.top{gap:0}nav.top a{padding:4px 8px;font-size:13px}}
+
+.sit{display:block;width:min(260px,70%);margin:24px auto}main{padding-bottom:40px}
+@media(max-width:700px){nav.top{gap:0}nav.top a{padding:4px 8px;font-size:13px}}
 </style>
-</head>
+<link rel="icon" href="images/icons/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#09090b">
+<meta property="og:image" content="https://2math0.github.io/portfolio/images/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Thomas Meshail, Flutter developer in Cairo">
+<meta property="og:site_name" content="Thomas Meshail">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Thomas Meshail — Flutter Developer">
+<meta name="twitter:description" content="Four years building Flutter apps for iOS, Android and the web. Physio, the Ashtar school platform, eGuidance, Indyx, Speed Service and boolean_validation.">
+<meta name="twitter:image" content="https://2math0.github.io/portfolio/images/og.png">
+<style>.skip{position:absolute;left:-999px;top:8px;background:#fafafa;color:#09090b;padding:8px 14px;border-radius:10px;z-index:20}.skip:focus{left:8px}</style>
+<style>
+.shell{max-width:1320px;margin:auto;display:grid;grid-template-columns:minmax(300px,2fr) 3fr;gap:56px;padding:0 32px}
+.side{position:sticky;top:0;align-self:start;max-height:100vh;overflow:auto;padding:40px 0}
+.side h1{font-size:clamp(38px,4.4vw,60px)}.tag{color:#83e6c2;margin:0 0 8px}.hook{font-size:20px;line-height:1.4}
+.side nav{display:flex;flex-wrap:wrap;gap:4px 16px}.side nav a{color:#a1a1aa;text-decoration:none}.side nav a.on{color:#fafafa;text-decoration:underline}
+.fun{padding-left:18px;color:#a1a1aa;font-size:14px}.stats{gap:18px}.stats li{max-width:120px}
+main .wrap{padding:0;max-width:none}main{padding:0 150px 260px 0;min-width:0}
+.work,.card,.steps li,h2{opacity:1}.work,.card{transition:transform .25s}.work:hover,.card:hover{transform:translateY(-6px)}
+.in{animation:slide .6s cubic-bezier(.2,.8,.2,1) both}@keyframes slide{from{opacity:0;transform:translateX(-24px)}}
+a.card{display:block;text-decoration:none;color:#fafafa}a.card img,.shots img{width:100%;border-radius:14px}.shots img{width:auto;height:320px}
+#buddy{position:fixed;right:12px;bottom:8px;width:150px;height:188px;border:0;background:none;padding:0;cursor:pointer;z-index:8}#buddy canvas{width:100%;height:100%}
+@media(max-width:860px){main{padding-right:0}.shell{grid-template-columns:1fr;gap:0;padding:0 18px}.side{position:static;max-height:none;padding:24px 0}#buddy{width:80px;height:100px}}
+@media(prefers-reduced-motion:reduce){.in{animation:none}}
+</style>
+<style>
+:root{--h:160}
+@property --h{syntax:"<number>";inherits:true;initial-value:160}
+body{transition:--h .8s;background:radial-gradient(900px 600px at 85% 0,hsl(var(--h) 70% 30%/.28),transparent),radial-gradient(800px 700px at 0 100%,hsl(calc(var(--h) + 70) 70% 32%/.22),transparent),#0b0b12 fixed}
+.work,.card,.posts li,.chips li{background:linear-gradient(145deg,hsl(var(--c,230) 30% 17%),hsl(var(--c,230) 22% 11%));border:1px solid hsl(var(--c,230) 45% 35%/.45)}
+#glow{position:fixed;inset:0;pointer-events:none;z-index:20;mix-blend-mode:screen;background:radial-gradient(340px circle at var(--x,-999px) var(--y,-999px),hsl(var(--h) 80% 65%/.16),transparent 70%)}
+main h2,.side h1 span,.hook b,.work h3{color:hsl(var(--c,var(--h)) 85% 72%)}.ic{stroke:currentColor}
+.btn:first-child{background:hsl(var(--h) 80% 70%)}#load{background:hsl(var(--h) 85% 65%)}
+.car{position:relative}.track{display:flex!important;flex-wrap:nowrap!important;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 0;scrollbar-width:none}
+.track>*{flex:0 0 min(300px,82%);scroll-snap-align:start}.shots.track>*{flex:0 0 auto}
+.arrows{display:flex;gap:8px;justify-content:flex-end}.arrows button{width:40px;height:40px;border-radius:50%;border:1px solid #444;background:#18181b;color:#fff;cursor:pointer}
+.type:after{content:"▍";color:hsl(var(--h) 85% 70%);animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+#trip{position:fixed;right:18px;top:50%;transform:translateY(-50%);z-index:9;list-style:none;margin:0;padding:0}
+#trip button{display:flex;flex-direction:row-reverse;align-items:center;gap:8px;background:none;border:0;color:#a1a1aa;padding:9px 0;cursor:pointer;margin-left:auto;font:12px Sora,sans-serif}
+#trip i{width:12px;height:12px;border-radius:50%;border:2px solid #555}#trip .done i{background:hsl(var(--h) 80% 65%);border-color:transparent}
+#trip span{opacity:0}#trip .here span,#trip button:hover span,#trip button:focus-visible span{opacity:1;color:#fff}
+.chips li{cursor:pointer}.chips li[aria-pressed=true]{outline:2px solid hsl(var(--h) 85% 70%)}.work.hit{box-shadow:0 0 0 2px hsl(var(--h) 85% 70%)}
+@media(max-width:860px){#trip{top:auto;bottom:10px;left:12px;right:auto;transform:none;display:flex;gap:10px;background:#18181bee;padding:0 12px;border-radius:99px}#trip span{display:none}}
+@media(prefers-reduced-motion:reduce){.type:after{animation:none}}
+</style></head>
 <body>
 <div id="load"></div>
-<header class="hero" data-side="r"><div class="wrap">
-<img class="photo" src="images/photo.webp" alt="Thomas Meshail">
-<p class="tagline">Open to full-time roles and freelance projects</p>
-<h1>Thomas Meshail</h1><p class="role">Flutter developer in Cairo building mobile and web apps</p>
-<p class="intro">I handle the parts that do not show in a demo: offline storage, auth, release versioning, Arabic right-to-left layout and screen reader support. I’m currently learning backend and AI engineering.</p>
-<p class="cta"><a class="btn" href="mailto:thomas.meshail@gmail.com?subject=Project%20or%20role">Email me</a><a class="btn alt" href="https://www.linkedin.com/in/thomas-meshail/">LinkedIn</a><a class="btn alt" href="https://github.com/2Math0">GitHub</a></p>
-<ul class="stats"><li><b>15,000</b>daily users on NIS, a platform I work on</li><li><b>1M+</b>installs of its Android app</li><li><b>731</b>tests in my product, Physio</li></ul></div></header>
-<nav class="top" aria-label="Sections"><a href="#services">Services</a><a href="#work">Work</a><a href="#path">Path</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<a class="skip" href="#work">Skip to content</a>
+<div class="shell"><header class="side">
+<p class="tag">● Open to full-time roles and freelance work</p>
+<h1>Thomas Meshail</h1><p class="role">Flutter developer in Cairo</p>
+<p class="hook">Your app looks great in the demo.<br><b>I make it survive real users.</b></p>
+<p class="cta"><a class="btn" href="mailto:thomas.meshail@gmail.com?subject=Let%E2%80%99s%20talk">Email me</a><a class="btn alt" href="https://www.linkedin.com/in/thomas-meshail/">LinkedIn</a><a class="btn alt" href="https://github.com/2Math0">GitHub</a></p>
+<ul class="stats"><li><b>17,500</b>people use a platform I work on daily</li><li><b>1M+</b>installs of its Android app</li><li><b id="dl">731</b><span>tests in my own product</span></li></ul>
+<ul class="fun"><li>No Wi-Fi? Your app shouldn’t panic.</li><li>Arabic that reads right. Literally right-to-left.</li><li>Now teaching myself backend and AI engineering.</li></ul>
+<nav aria-label="Sections"><a href="#services">Services</a><a href="#work">Work</a><a href="#code">Code</a><a href="#path">Path</a><a href="#writing">Writing</a><a href="#skills">Skills</a></nav></header>
 <main>
-<section class="wrap" aria-labelledby="services" data-side="l"><h2 class="section-title" id="services"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>What I can do for you</h2><div class="grid"><div class="card"><h3>Mobile and web apps</h3><p>Flutter apps for iOS, Android and the web from one codebase.</p></div><div class="card"><h3>APIs and auth</h3><p>REST APIs with NestJS, Prisma and Postgres, with refresh-token sign-in.</p></div><div class="card"><h3>Arabic and accessibility</h3><p>Right-to-left layouts, Arabic search and screen reader support.</p></div></div></section>
-<section class="wrap" aria-labelledby="work" data-side="r"><h2 class="section-title" id="work"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v13H3zM8 7V4h8v3"/></svg>Selected work</h2><article class="work">
+<section class="wrap" aria-labelledby="services"><h2 class="section-title" id="services"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>What I can do for you</h2><div class="grid"><div class="card"><h3>Mobile and web apps</h3><p>Flutter apps for iOS, Android and the web from one codebase.</p></div><div class="card"><h3>APIs and auth</h3><p>REST APIs with NestJS, Prisma and Postgres, with refresh-token sign-in.</p></div><div class="card"><h3>Arabic and accessibility</h3><p>Right-to-left layouts, Arabic search and screen reader support.</p></div></div></section>
+<section class="wrap" aria-labelledby="work"><h2 class="section-title" id="work"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v13H3zM8 7V4h8v3"/></svg>Selected work</h2><article class="work">
       <h3>Physio</h3>
       <p class="meta">Own product · home-visit physiotherapy marketplace · 2026 – present</p>
       <p class="lead">A physiotherapy marketplace I’m building as my own product, with 731 tests</p>
@@ -100,9 +147,9 @@ h2.in .ic path{stroke-dasharray:120;animation:draw 1.2s both}@keyframes draw{fro
     </article><article class="work">
       <h3>Ashtar</h3>
       <p class="meta">Flutter Developer · Jul 2024 – present · Cairo, Egypt</p>
-      <p class="lead">A school platform used by 15,000 people a day</p>
+      <p class="lead">A school platform used by 17,500 people a day</p>
 <details><summary>What I built</summary><p>
-        One employer, three products. NIS is a multi-tenant school platform used by 15,000 people a
+        One employer, three products. NIS is a multi-tenant school platform used by 17,500 people a
         day, with ten roles from student to academic dean across every branch, on Flutter Web,
         Android and iOS; the Android build is past one million installs. Apts is a real estate
         rental platform with five user types. Most of what I built is the layer under the features:
@@ -171,9 +218,8 @@ h2.in .ic path{stroke-dasharray:120;animation:draw 1.2s both}@keyframes draw{fro
         <li><a href="https://medium.com/@thomas.meshail/stop-writing-boring-form-validation-heres-boolean-validation-ed3929e80ebf" target="_blank" rel="noopener">Written up on Medium</a></li>
       </ul>
     </article></section>
-<section class="wrap" aria-labelledby="open" data-side="l"><h2 class="section-title" id="open"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6 2 12l6 6M16 6l6 6-6 6"/></svg>Open source</h2><div class="grid"><div class="card"><h3>universal_viewer</h3><p>A Flutter package that shows websites, documents, video and images on web and mobile.</p><img src="images/projects/universal_viewer.webp" alt="universal_viewer screenshot" loading="lazy" onerror="this.remove()"><a href="https://github.com/2Math0/universal_viewer">View code on GitHub</a></div><div class="card"><h3>paste_anything_editor</h3><p>Paste rich content from Word, Excel and web pages without losing formatting.</p><img src="images/projects/paste_anything.webp" alt="paste_anything_editor screenshot" loading="lazy" onerror="this.remove()"><a href="https://github.com/2Math0/paste_anything_editor">View code on GitHub</a></div><div class="card"><h3>logger_package</h3><p>Structured logging for Flutter with tags for filtering.</p><img src="images/projects/logger.webp" alt="logger_package screenshot" loading="lazy" onerror="this.remove()"><a href="https://github.com/2Math0/logger_package">View code on GitHub</a></div></div></section>
-<section data-side="r" class="wrap" aria-labelledby="path"><h2 class="section-title" id="path"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19a2 2 0 1 0 .1 0M19 5a2 2 0 1 0 .1 0M7 19h10a3 3 0 0 0 0-6H8a3 3 0 0 1 0-6h9"/></svg>Path</h2><ol class="steps"><li><b>2018</b><span>Started coding</span></li><li><b>2020</b><span>Started with Flutter</span></li><li><b>Jul 2024</b><span>Joined Ashtar as Flutter Developer</span></li><li><b>2026</b><span>Started building Physio and Indyx</span></li><li><b>Now</b><span>Learning backend and AI engineering</span></li></ol></section>
-<section data-side="l" class="wrap" aria-labelledby="writing">
+<section class="wrap" aria-labelledby="path"><h2 class="section-title" id="path"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19a2 2 0 1 0 .1 0M19 5a2 2 0 1 0 .1 0M7 19h10a3 3 0 0 0 0-6H8a3 3 0 0 1 0-6h9"/></svg>Path</h2><ol class="steps"><li><b>2018</b><span>Started coding</span></li><li><b>2020</b><span>Started with Flutter</span></li><li><b>Jul 2024</b><span>Joined Ashtar as Flutter Developer</span></li><li><b>2026</b><span>Started building Physio and Indyx</span></li><li><b>Now</b><span>Learning backend and AI engineering</span></li></ol></section>
+<section class="wrap" aria-labelledby="writing">
     <h2 class="section-title" id="writing"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4-1L19 8l-3-3L5 16z"/></svg>Writing</h2>
     <ul class="posts">
       <li>
@@ -190,7 +236,7 @@ h2.in .ic path{stroke-dasharray:120;animation:draw 1.2s both}@keyframes draw{fro
       </li>
     </ul>
   </section>
-<section data-side="r" class="wrap" aria-labelledby="skills">
+<section class="wrap" aria-labelledby="skills">
     <h2 class="section-title" id="skills"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5zM3 13l9 5 9-5"/></svg>Skills</h2>
     <ul class="chips"><li><img src="images/icons/flutter.svg" alt="" width="26" height="26">Flutter</li><li><img src="images/icons/dart.svg" alt="" width="26" height="26">Dart</li><li><img src="images/icons/typescript.svg" alt="" width="26" height="26">TypeScript</li><li><img src="images/icons/nestjs.svg" alt="" width="26" height="26">NestJS</li><li><img src="images/icons/prisma.svg" alt="" width="26" height="26">Prisma</li><li><img src="images/icons/postgresql.svg" alt="" width="26" height="26">PostgreSQL</li><li><img src="images/icons/firebase.svg" alt="" width="26" height="26">Firebase</li><li><img src="images/icons/supabase.svg" alt="" width="26" height="26">Supabase</li><li><img src="images/icons/mongodb.svg" alt="" width="26" height="26">MongoDB</li><li><img src="images/icons/sqlite.svg" alt="" width="26" height="26">SQLite</li><li><img src="images/icons/python.svg" alt="" width="26" height="26">Python</li><li><img src="images/icons/graphql.svg" alt="" width="26" height="26">GraphQL</li><li><img src="images/icons/amazonwebservices.svg" alt="" width="26" height="26">AWS</li><li><img src="images/icons/sentry.svg" alt="" width="26" height="26">Sentry</li><li><img src="images/icons/vercel.svg" alt="" width="26" height="26">Vercel</li></ul>
     <dl class="skills">
@@ -211,55 +257,85 @@ h2.in .ic path{stroke-dasharray:120;animation:draw 1.2s both}@keyframes draw{fro
       <dd>RTL layout, Arabic normalization and search, screen reader semantics, focus order.</dd>
     </dl>
   </section>
-<section class="wrap" aria-labelledby="contact" data-side="l"><h2 class="section-title" id="contact"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg>Hire me</h2><p>Tell me about the role or the app you need.</p><p class="cta"><a class="btn" href="mailto:thomas.meshail@gmail.com">thomas.meshail@gmail.com</a></p><img class="sit" src="images/sitting.webp" alt="Thomas sitting cross-legged, smiling" loading="lazy"></section>
-</main>
-<canvas id="me" aria-hidden="true"></canvas><div id="ring" aria-hidden="true"></div>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<section class="wrap" aria-labelledby="code"><h2 class="section-title" id="code">Fresh from GitHub</h2><div class="grid" id="repos"><a class="card" href="https://github.com/2Math0">See my repositories</a></div></section>
+</main></div>
+<button id="buddy" aria-label="Back to top" title="Back to top"><canvas width="240" height="300" aria-hidden="true"></canvas></button>
 <script>
 const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const rv=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rv.unobserve(e.target)}}));
-document.querySelectorAll('.work,.steps li,h2,.card').forEach(x=>rv.observe(x));
+const watch=()=>document.querySelectorAll('.work,.card,.steps li,h2').forEach(x=>rv.observe(x));watch();
 const bar=document.getElementById('load');addEventListener('scroll',()=>bar.style.transform=`scaleX(${scrollY/(document.documentElement.scrollHeight-innerHeight)})`,{passive:true});
-if(matchMedia('(pointer:fine)').matches){const o=document.getElementById('ring');addEventListener('pointermove',e=>{o.style.opacity=1;o.style.transform=`translate(${e.clientX}px,${e.clientY}px)`})}
-const c=document.getElementById('me');
-if(!window.THREE)c.remove();else try{
-const r=new THREE.WebGLRenderer({canvas:c,alpha:true,antialias:true});r.setPixelRatio(Math.min(devicePixelRatio,2));
-const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(30,c.clientWidth/c.clientHeight,.1,60);cam.position.set(0,-.7,13.5);r.setSize(c.clientWidth,c.clientHeight,false);
-sc.add(new THREE.HemisphereLight(0xffffff,0x444455,1));const dl=new THREE.DirectionalLight(0xffffff,.6);dl.position.set(3,4,6);sc.add(dl);
-const man=new THREE.Group();sc.add(man);
-const add=(g,col,x,y,z,p=man)=>{const m=new THREE.Mesh(g,new THREE.MeshStandardMaterial({color:col,flatShading:true,roughness:.85}));m.position.set(x,y,z);p.add(m);return m};
-const box=(w,h,d)=>new THREE.BoxGeometry(w,h,d),cyl=(a,b,h,n=5)=>new THREE.CylinderGeometry(a,b,h,n);
-const SKIN=0xc99070,SHIRT=0x553222,FOLD=0x6a402c,HAIR=0x1e1714,STUB=0x6b4a3b,DARK=0x111113,PANT=0xa89c8a;
-add(cyl(1.05,.82,2.1,6),SHIRT,0,-1.3,0).scale.z=.6;
-add(cyl(.28,.32,.6,6),SKIN,0,-.1,0);
-[-1,1].forEach(s=>{add(box(.55,.2,.12),FOLD,s*.3,-.34,.52).rotation.z=-s*.55;add(box(.55,.45,.1),FOLD,s*.42,-.95,.55);add(box(.09,.09,.06),DARK,s*.42,-.82,.62)});
-[-.6,-1.1,-1.6,-2.1].forEach(y=>add(box(.09,.09,.06),DARK,0,y,.6));
-const legs=[-1,1].map(s=>{const g=new THREE.Group();g.position.set(s*.42,-2.35,0);man.add(g);add(cyl(.36,.24,1.7),PANT,0,-.8,0,g);add(box(.46,.28,.75),0xf1f1ee,0,-1.75,.15,g);return g});
-const head=new THREE.Group();head.position.y=.95;man.add(head);
-const P=(pts,col,z=1)=>{const m=add(new THREE.LatheGeometry(pts.map(a=>new THREE.Vector2(a[0],a[1])),8,Math.PI/8),col,0,0,0,head);m.scale.z=z;return m};
-P([[0,-.9],[.36,-.82],[.66,-.45]],STUB,.9);
-P([[.66,-.45],[.74,.05],[.72,.45],[.56,.82],[0,.93]],SKIN,.9);
-add(new THREE.SphereGeometry(.77,7,3,0,Math.PI*2,0,1.15),HAIR,0,.24,-.04,head);
-add(box(1.2,.75,.25),HAIR,0,.2,-.6,head);
-add(new THREE.ConeGeometry(.13,.38,4),SKIN,0,-.08,.72,head);
-add(box(.36,.07,.05),0x8d4f47,0,-.42,.68,head);
-add(box(.5,.09,.05),STUB,0,-.31,.69,head);
-[-1,1].forEach(s=>{const f=add(new THREE.TorusGeometry(.24,.035,3,6),DARK,s*.29,.1,.73,head);f.scale.y=.88;add(box(.09,.08,.04),DARK,s*.29,.1,.68,head);add(box(.36,.08,.08),HAIR,s*.29,.42,.68,head);add(box(.04,.05,.65),DARK,s*.57,.14,.4,head);add(new THREE.OctahedronGeometry(.17),SKIN,s*.75,0,0,head)});
-add(box(.12,.04,.04),DARK,0,.16,.75,head);
-const arm=s=>{const u=new THREE.Group();u.position.set(s*.98,-.5,0);man.add(u);add(cyl(.3,.23,1.05),SHIRT,0,-.45,0,u);const l=new THREE.Group();l.position.y=-.95;u.add(l);add(cyl(.24,.2,.65),SHIRT,0,-.25,0,l);add(cyl(.15,.12,.4),SKIN,0,-.72,0,l);if(s<0)add(box(.34,.2,.34),DARK,0,-.78,0,l);add(new THREE.OctahedronGeometry(.23),SKIN,0,-1.07,0,l);return[u,l]};
-const [lu]=arm(-1),[ru,rl]=arm(1);lu.rotation.z=-.14;
-let wave=220,walk=0,face=0;
-c.onclick=()=>wave=160;
-const spots=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const left=e.target.dataset.side==='l';
-const to=left?8:innerWidth-c.clientWidth-20;const from=c.getBoundingClientRect().left;
-if(Math.abs(to-from)>20){c.style.left=to+'px';if(!still){walk=80;face=to>from?1:-1}}wave=200}),{rootMargin:'-45% 0px -45% 0px'});
-document.querySelectorAll('[data-side]').forEach(x=>spots.observe(x));
-(function f(t=0){const k=walk>0?Math.sin(t/90):0;if(walk>0)walk--;const up=walk<=0&&wave>0;if(up)wave--;
-legs[0].rotation.x=k*.6;legs[1].rotation.x=-k*.6;lu.rotation.x=-k*.5;
-ru.rotation.z+=((up?1.55:.14)-ru.rotation.z)*.12;rl.rotation.z+=((up?1.5+Math.sin(t/110)*.45:0)-rl.rotation.z)*.2;
-man.rotation.y+=((walk>0?face*1.1:0)-man.rotation.y)*.1;man.position.y=still?0:Math.sin(t/600)*.05;
+let look=0;const sp=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const id=e.target.id;
+document.querySelectorAll('.side nav a').forEach(a=>a.classList.toggle('on',a.hash==='#'+id));look=['services','work','code','path','writing','skills'].indexOf(id)}),{rootMargin:'0px 0px -55% 0px'});
+document.querySelectorAll('main h2').forEach(x=>sp.observe(x));
+document.getElementById('buddy').onclick=()=>scrollTo({top:0,behavior:still?'auto':'smooth'});
+// Live: GitHub repositories
+fetch('https://api.github.com/users/2Math0/repos?sort=pushed&per_page=30').then(r=>r.ok?r.json():Promise.reject()).then(list=>{
+const pick=list.filter(r=>!r.fork&&r.description&&!['portfolio','2Math0'].includes(r.name)).slice(0,4);if(!pick.length)return;
+const box=document.getElementById('repos');box.textContent='';pick.forEach(r=>{const a=document.createElement('a');a.className='card';a.href=r.html_url;
+const i=new Image();i.src='https://opengraph.githubassets.com/1/'+r.full_name;i.alt=r.name;i.loading='lazy';i.onerror=()=>i.remove();
+const p=document.createElement('p');p.textContent=r.description;a.append(i,p);box.append(a)});watch()}).catch(()=>{});
+// Live: App Store screenshots (JSONP)
+document.querySelectorAll('.work').forEach((w,n)=>{const m=w.querySelector('a[href*="apps.apple.com"]')?.href.match(/id(\d+)/);if(!m)return;
+window['store'+n]=d=>{const s=d.results?.[0]?.screenshotUrls?.slice(0,3);if(!s?.length)return;let box=w.querySelector('.shots');if(!box){box=document.createElement('div');box.className='shots';w.append(box)}
+box.textContent='';s.forEach(u=>{const i=new Image();i.src=u;i.loading='lazy';i.alt=w.querySelector('h3').textContent+' App Store screenshot';box.append(i)})};
+const t=document.createElement('script');t.src=`https://itunes.apple.com/lookup?id=${m[1]}&country=eg&callback=store${n}`;document.body.append(t)});
+
+addEventListener('DOMContentLoaded',()=>{const cv=document.querySelector('#buddy canvas');if(!window.THREE){cv.parentNode.remove();return}try{
+const r=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:true});r.setSize(240,300,false);
+const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(30,.8,.1,50);cam.position.set(0,0,9.5);
+sc.add(new THREE.HemisphereLight(0xffffff,0x665577,1.05));const d=new THREE.DirectionalLight(0xffffff,.45);d.position.set(3,4,5);sc.add(d);
+const me=new THREE.Group();sc.add(me);
+const add=(g,c,x,y,z,p=me)=>{const m=new THREE.Mesh(g,new THREE.MeshStandardMaterial({color:c,roughness:.7}));m.position.set(x,y,z);p.add(m);return m};
+const ball=s=>new THREE.SphereGeometry(s,32,24),ring=(a,b,arc)=>new THREE.TorusGeometry(a,b,12,40,arc);
+const SKIN=0xe0a785,HAIR=0x2a1d18,DARK=0x141416,SHIRT=0x6b3f29;
+add(ball(1.15),SKIN,0,.55,0);
+add(new THREE.SphereGeometry(1.2,32,16,0,6.29,0,1.1),HAIR,0,.66,-.08).rotation.x=-.25;
+add(ball(.4),HAIR,.25,1.62,.45).scale.set(1.5,.6,1);
+[-1,1].forEach(s=>{add(ball(.24),SKIN,s*1.13,.45,0);add(ball(.13),DARK,s*.4,.58,1.05);add(ball(.045),0xffffff,s*.4+.05,.63,1.17);add(ring(.3,.045),DARK,s*.41,.56,1.14);add(ball(.16),0xe88d80,s*.68,.18,.9).scale.z=.3});
+add(ring(.11,.035,Math.PI),DARK,0,.66,1.18);
+add(ring(.3,.06,Math.PI),0x7a3b35,0,.2,1.1).rotation.z=Math.PI;
+add(ring(.72,.17,Math.PI),HAIR,0,.2,.68).rotation.set(.35,0,Math.PI);
+add(new THREE.CylinderGeometry(.5,.82,1.2,32),SHIRT,0,-1.1,0);add(ball(.82),SHIRT,0,-1.6,0).scale.y=.35;
+[-.8,-1.15,-1.5].forEach((y,i)=>add(ball(.06),DARK,0,y,.62+i*.09));
+const hand=[-1,1].map(s=>add(ball(.24),SKIN,s*1.02,-1.1,.2));
+const shapes=[new THREE.TorusGeometry(.3,.12,10,6),new THREE.BoxGeometry(.4,.7,.1),new THREE.TorusKnotGeometry(.22,.08,64,8),new THREE.ConeGeometry(.3,.55,4),new THREE.OctahedronGeometry(.38),new THREE.IcosahedronGeometry(.36)];
+const cols=[0xffc46b,0x5cc8ff,0x83e6c2,0xff9e7a,0xc9a2ff,0xfafafa];
+const prop=add(shapes[0],cols[0],1.35,-.45,.5);let shown=0,spin=0,mx=0,my=0;
+addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.85;my=e.clientY/innerHeight-.8});
+(function f(t=0){const n=Math.max(0,look);if(n!==shown){shown=n;prop.geometry=shapes[n];prop.material.color.set(cols[n]);spin=still?0:6.283}
+spin*=.92;me.rotation.y+=(mx*.6-me.rotation.y)*.08;me.rotation.y+=0;me.rotation.x+=(my*.2-me.rotation.x)*.08;
+prop.rotation.y=t/700+spin;if(!still){me.position.y=Math.sin(t/550)*.07;hand[1].position.y=-.6+Math.abs(Math.sin(t/260))*.25+(spin>.1?.3:0)}
 r.render(sc,cam);requestAnimationFrame(f)})();
-}catch(e){c.remove()}
+}catch(e){cv.parentNode.remove()}});
+</script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<div id="glow" aria-hidden="true"></div><ol id="trip" aria-label="Your journey through this profile"></ol>
+<script>
+(()=>{const calm=matchMedia('(prefers-reduced-motion: reduce)').matches,root=document.body;
+if(matchMedia('(pointer:fine)').matches)addEventListener('pointermove',e=>{const g=document.getElementById('glow').style;g.setProperty('--x',e.clientX+'px');g.setProperty('--y',e.clientY+'px')});
+// typing
+const role=document.querySelector('.role');const words=['Flutter developer in Cairo','I build for iOS, Android and web','I make Arabic layouts feel native','Learning backend and AI engineering'];
+if(!calm){role.setAttribute('aria-label',words[0]);role.classList.add('type');let w=0,n=words[0].length,d=-1;(function t(){n+=d;role.textContent=words[w].slice(0,n)||'\u00a0';let ms=d>0?60:30;
+if(n===0){d=1;w=(w+1)%words.length}else if(n===words[w].length){d=-1;ms=2200}setTimeout(t,ms)})()}
+// journey stepper + section colors
+const heads=[...document.querySelectorAll('main h2')],hues=[160,205,265,320,35,95],trip=document.getElementById('trip');
+heads.forEach((s,i)=>{s.closest('section').style.setProperty('--c',hues[i%6]);const li=document.createElement('li'),b=document.createElement('button'),d=document.createElement('i'),t=document.createElement('span');
+t.textContent=`${i+1}/${heads.length} ${s.textContent.trim()}`;b.setAttribute('aria-label',t.textContent);b.append(d,t);b.onclick=()=>s.scrollIntoView({behavior:calm?'auto':'smooth'});li.append(b);trip.append(li)});
+const move=()=>{let at=0;heads.forEach((s,i)=>{if(s.getBoundingClientRect().top<innerHeight*.45)at=i});if(scrollY+innerHeight>=document.documentElement.scrollHeight-4)at=heads.length-1;
+[...trip.children].forEach((li,i)=>{li.classList.toggle('done',i<=at);li.classList.toggle('here',i===at)});root.style.setProperty('--h',hues[at%6])};
+addEventListener('scroll',move,{passive:true});move();
+// carousels
+const carousel=el=>{if(!el||el.classList.contains('track'))return;el.classList.add('track');el.tabIndex=0;const nav=document.createElement('div');nav.className='arrows';
+[-1,1].forEach(k=>{const b=document.createElement('button');b.textContent=k<0?'←':'→';b.setAttribute('aria-label',k<0?'Previous':'Next');b.onclick=()=>el.scrollBy({left:k*el.clientWidth*.8,behavior:calm?'auto':'smooth'});nav.append(b)});el.after(nav)};
+document.querySelectorAll('main .grid,.shots,.posts').forEach(carousel);
+new MutationObserver(()=>document.querySelectorAll('.shots').forEach(carousel)).observe(document.querySelector('main'),{childList:true,subtree:true});
+// tap a skill to light up matching work
+document.querySelectorAll('.chips li').forEach(c=>{c.tabIndex=0;c.setAttribute('role','button');c.setAttribute('aria-pressed','false');
+const go=()=>{const on=c.getAttribute('aria-pressed')!=='true';document.querySelectorAll('.chips li').forEach(x=>x.setAttribute('aria-pressed','false'));c.setAttribute('aria-pressed',on);
+const hits=[...document.querySelectorAll('.work')].filter(w=>{const y=on&&w.textContent.toLowerCase().includes(c.textContent.trim().toLowerCase());w.classList.toggle('hit',y);return y});
+if(hits[0])hits[0].scrollIntoView({block:'center',behavior:calm?'auto':'smooth'})};
+c.onclick=go;c.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}}})})();
 </script>
 </body>
 </html>

@@ -2,7 +2,7 @@
 
 > Flutter developer in Cairo, open to full-time roles and freelance projects. Currently learning backend and AI engineering.
 
-- [Portfolio](https://2math0.github.io/portoflio/): work, services, skills
+- [Portfolio](https://2math0.github.io/portfolio/): work, services, skills
 - [GitHub](https://github.com/2Math0)
 - [LinkedIn](https://www.linkedin.com/in/thomas-meshail/)
 - Email: thomas.meshail@gmail.com
