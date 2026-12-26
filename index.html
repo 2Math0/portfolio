@@ -57,7 +57,7 @@ footer{margin-top:64px;padding-bottom:40px}
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Thomas Meshail", "jobTitle": "Flutter Developer", "email": "thomas.meshail@gmail.com", "url": "https://2math0.github.io/portoflio/", "address": {"@type": "PostalAddress", "addressLocality": "Cairo", "addressCountry": "EG"}, "knowsAbout": ["Flutter", "Dart", "NestJS", "Arabic right-to-left", "Accessibility"], "sameAs": ["https://github.com/2Math0", "https://www.linkedin.com/in/thomas-meshail/", "https://pub.dev/packages/boolean_validation"]}</script>
 <meta property="og:image" content="https://2math0.github.io/portoflio/images/photo.webp">
-<style>.wrap{max-width:900px}.hero{min-height:80vh}
+<style>.wrap{max-width:900px}.hero .wrap{display:block;padding-top:48px}.hero{min-height:80vh}
 .role{font-size:22px;margin:8px 0}.cta{display:flex;flex-wrap:wrap;gap:10px}.btn{background:#fafafa;color:#09090b;border-radius:14px;padding:10px 20px;text-decoration:none;font-weight:600}.btn.alt{background:#27272a;color:#fafafa}
 .stats{display:flex;flex-wrap:wrap;gap:28px;list-style:none;padding:0;color:#a1a1aa;font-size:13px}.stats b{display:block;font-size:30px;color:#fafafa}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}.card{background:#18181b;border-radius:26px;padding:22px;min-width:0;overflow-wrap:anywhere}.card h3{margin:0}.card img{width:100%;border-radius:14px}
@@ -65,31 +65,20 @@ section[aria-labelledby=work]{display:block}.work{margin-bottom:16px}
 .ic{width:28px;height:28px;fill:none;stroke:#fafafa;stroke-width:1.8;stroke-linejoin:round;margin-right:12px;vertical-align:-4px}
 h2.in .ic path{stroke-dasharray:120;animation:draw 1.2s both}@keyframes draw{from{stroke-dashoffset:120}}
 #load{position:fixed;top:0;left:0;right:0;height:3px;background:#fafafa;transform-origin:left;transform:scaleX(0);z-index:10}
-
-.sit{display:block;width:min(260px,70%);margin:24px auto}header.hero{display:grid;grid-template-columns:1.4fr 1fr;gap:32px;align-items:center;padding-top:48px}
-.stage{perspective:900px;display:grid;place-items:center}
-#phone{width:240px;min-height:440px;border:8px solid #27272a;border-radius:40px;background:#18181b;padding:28px 18px;display:flex;flex-direction:column;gap:12px;transition:transform .15s}
-#phone h2{margin:0;font-size:30px}#phone p{margin:0;color:#a1a1aa;font-size:14px}
-.row{display:flex;gap:10px;align-items:center;background:#27272a;border-radius:14px;padding:10px;font-size:14px}.row i{width:28px;height:28px;border-radius:9px;background:#fafafa}
-#phone button{margin-top:auto;border:0;border-radius:14px;padding:12px;font:600 16px inherit;font-family:inherit;background:#fafafa;color:#09090b;cursor:pointer}
-@media(max-width:700px){header.hero{grid-template-columns:1fr}}
-@media(max-width:700px){nav.top{gap:0}nav.top a{padding:4px 8px;font-size:13px}}
+#me{position:fixed;bottom:0;left:calc(100vw - 210px);width:190px;height:290px;z-index:6;cursor:pointer;transition:left 1.3s linear}
+.sit{display:block;width:min(260px,70%);margin:24px auto}main{padding-bottom:200px}
+@media(max-width:700px){#me{width:84px;height:128px;left:calc(100vw - 92px)}nav.top{gap:0}nav.top a{padding:4px 8px;font-size:13px}}
 </style>
 </head>
 <body>
 <div id="load"></div>
-<header class="hero wrap"><div>
+<header class="hero" data-side="r"><div class="wrap">
 <img class="photo" src="images/photo.webp" alt="Thomas Meshail">
 <p class="tagline">Open to full-time roles and freelance projects</p>
 <h1>Thomas Meshail</h1><p class="role">Flutter developer in Cairo building mobile and web apps</p>
 <p class="intro">I handle the parts that do not show in a demo: offline storage, auth, release versioning, Arabic right-to-left layout and screen reader support. I’m currently learning backend and AI engineering.</p>
 <p class="cta"><a class="btn" href="mailto:thomas.meshail@gmail.com?subject=Project%20or%20role">Email me</a><a class="btn alt" href="https://www.linkedin.com/in/thomas-meshail/">LinkedIn</a><a class="btn alt" href="https://github.com/2Math0">GitHub</a></p>
-</div><div class="stage"><div id="phone" dir="ltr" lang="en"><h2 data-ar="أهلًا">Hello</h2>
-<p data-ar="الواجهة دي بتشتغل من اليمين للشمال كمان">This screen works right to left too</p>
-<div class="row"><i></i><span data-ar="تطبيقات الموبايل">Mobile apps</span></div>
-<div class="row"><i></i><span data-ar="تطبيقات الويب">Web apps</span></div>
-<div class="row"><i></i><span data-ar="سهولة الوصول">Accessibility</span></div>
-<button type="button" data-ar="English">عربي</button></div></div></header>
+<ul class="stats"><li><b>15,000</b>daily users on NIS, a platform I work on</li><li><b>1M+</b>installs of its Android app</li><li><b>731</b>tests in my product, Physio</li></ul></div></header>
 <nav class="top" aria-label="Sections"><a href="#services">Services</a><a href="#work">Work</a><a href="#path">Path</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
 <main>
 <section class="wrap" aria-labelledby="services" data-side="l"><h2 class="section-title" id="services"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>What I can do for you</h2><div class="grid"><div class="card"><h3>Mobile and web apps</h3><p>Flutter apps for iOS, Android and the web from one codebase.</p></div><div class="card"><h3>APIs and auth</h3><p>REST APIs with NestJS, Prisma and Postgres, with refresh-token sign-in.</p></div><div class="card"><h3>Arabic and accessibility</h3><p>Right-to-left layouts, Arabic search and screen reader support.</p></div></div></section>
@@ -224,17 +213,53 @@ h2.in .ic path{stroke-dasharray:120;animation:draw 1.2s both}@keyframes draw{fro
   </section>
 <section class="wrap" aria-labelledby="contact" data-side="l"><h2 class="section-title" id="contact"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg>Hire me</h2><p>Tell me about the role or the app you need.</p><p class="cta"><a class="btn" href="mailto:thomas.meshail@gmail.com">thomas.meshail@gmail.com</a></p><img class="sit" src="images/sitting.webp" alt="Thomas sitting cross-legged, smiling" loading="lazy"></section>
 </main>
-<div id="ring" aria-hidden="true"></div>
+<canvas id="me" aria-hidden="true"></canvas><div id="ring" aria-hidden="true"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
 const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const rv=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rv.unobserve(e.target)}}));
 document.querySelectorAll('.work,.steps li,h2,.card').forEach(x=>rv.observe(x));
 const bar=document.getElementById('load');addEventListener('scroll',()=>bar.style.transform=`scaleX(${scrollY/(document.documentElement.scrollHeight-innerHeight)})`,{passive:true});
 if(matchMedia('(pointer:fine)').matches){const o=document.getElementById('ring');addEventListener('pointermove',e=>{o.style.opacity=1;o.style.transform=`translate(${e.clientX}px,${e.clientY}px)`})}
-const ph=document.getElementById('phone');
-ph.querySelector('button').onclick=()=>{const ar=ph.dir!=='rtl';ph.dir=ar?'rtl':'ltr';ph.lang=ar?'ar':'en';
-ph.querySelectorAll('[data-ar]').forEach(x=>{x.dataset.en??=x.textContent;x.textContent=ar?x.dataset.ar:x.dataset.en})};
-if(!still)addEventListener('pointermove',e=>ph.style.transform=`rotateY(${(e.clientX/innerWidth-.5)*24}deg) rotateX(${(.5-e.clientY/innerHeight)*12}deg)`);
+const c=document.getElementById('me');
+if(!window.THREE)c.remove();else try{
+const r=new THREE.WebGLRenderer({canvas:c,alpha:true,antialias:true});r.setPixelRatio(Math.min(devicePixelRatio,2));
+const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(30,c.clientWidth/c.clientHeight,.1,60);cam.position.set(0,-.7,13.5);r.setSize(c.clientWidth,c.clientHeight,false);
+sc.add(new THREE.HemisphereLight(0xffffff,0x444455,1));const dl=new THREE.DirectionalLight(0xffffff,.6);dl.position.set(3,4,6);sc.add(dl);
+const man=new THREE.Group();sc.add(man);
+const add=(g,col,x,y,z,p=man)=>{const m=new THREE.Mesh(g,new THREE.MeshStandardMaterial({color:col,flatShading:true,roughness:.85}));m.position.set(x,y,z);p.add(m);return m};
+const box=(w,h,d)=>new THREE.BoxGeometry(w,h,d),cyl=(a,b,h,n=5)=>new THREE.CylinderGeometry(a,b,h,n);
+const SKIN=0xc99070,SHIRT=0x553222,FOLD=0x6a402c,HAIR=0x1e1714,STUB=0x6b4a3b,DARK=0x111113,PANT=0xa89c8a;
+add(cyl(1.05,.82,2.1,6),SHIRT,0,-1.3,0).scale.z=.6;
+add(cyl(.28,.32,.6,6),SKIN,0,-.1,0);
+[-1,1].forEach(s=>{add(box(.55,.2,.12),FOLD,s*.3,-.34,.52).rotation.z=-s*.55;add(box(.55,.45,.1),FOLD,s*.42,-.95,.55);add(box(.09,.09,.06),DARK,s*.42,-.82,.62)});
+[-.6,-1.1,-1.6,-2.1].forEach(y=>add(box(.09,.09,.06),DARK,0,y,.6));
+const legs=[-1,1].map(s=>{const g=new THREE.Group();g.position.set(s*.42,-2.35,0);man.add(g);add(cyl(.36,.24,1.7),PANT,0,-.8,0,g);add(box(.46,.28,.75),0xf1f1ee,0,-1.75,.15,g);return g});
+const head=new THREE.Group();head.position.y=.95;man.add(head);
+const P=(pts,col,z=1)=>{const m=add(new THREE.LatheGeometry(pts.map(a=>new THREE.Vector2(a[0],a[1])),8,Math.PI/8),col,0,0,0,head);m.scale.z=z;return m};
+P([[0,-.9],[.36,-.82],[.66,-.45]],STUB,.9);
+P([[.66,-.45],[.74,.05],[.72,.45],[.56,.82],[0,.93]],SKIN,.9);
+add(new THREE.SphereGeometry(.77,7,3,0,Math.PI*2,0,1.15),HAIR,0,.24,-.04,head);
+add(box(1.2,.75,.25),HAIR,0,.2,-.6,head);
+add(new THREE.ConeGeometry(.13,.38,4),SKIN,0,-.08,.72,head);
+add(box(.36,.07,.05),0x8d4f47,0,-.42,.68,head);
+add(box(.5,.09,.05),STUB,0,-.31,.69,head);
+[-1,1].forEach(s=>{const f=add(new THREE.TorusGeometry(.24,.035,3,6),DARK,s*.29,.1,.73,head);f.scale.y=.88;add(box(.09,.08,.04),DARK,s*.29,.1,.68,head);add(box(.36,.08,.08),HAIR,s*.29,.42,.68,head);add(box(.04,.05,.65),DARK,s*.57,.14,.4,head);add(new THREE.OctahedronGeometry(.17),SKIN,s*.75,0,0,head)});
+add(box(.12,.04,.04),DARK,0,.16,.75,head);
+const arm=s=>{const u=new THREE.Group();u.position.set(s*.98,-.5,0);man.add(u);add(cyl(.3,.23,1.05),SHIRT,0,-.45,0,u);const l=new THREE.Group();l.position.y=-.95;u.add(l);add(cyl(.24,.2,.65),SHIRT,0,-.25,0,l);add(cyl(.15,.12,.4),SKIN,0,-.72,0,l);if(s<0)add(box(.34,.2,.34),DARK,0,-.78,0,l);add(new THREE.OctahedronGeometry(.23),SKIN,0,-1.07,0,l);return[u,l]};
+const [lu]=arm(-1),[ru,rl]=arm(1);lu.rotation.z=-.14;
+let wave=220,walk=0,face=0;
+c.onclick=()=>wave=160;
+const spots=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const left=e.target.dataset.side==='l';
+const to=left?8:innerWidth-c.clientWidth-20;const from=c.getBoundingClientRect().left;
+if(Math.abs(to-from)>20){c.style.left=to+'px';if(!still){walk=80;face=to>from?1:-1}}wave=200}),{rootMargin:'-45% 0px -45% 0px'});
+document.querySelectorAll('[data-side]').forEach(x=>spots.observe(x));
+(function f(t=0){const k=walk>0?Math.sin(t/90):0;if(walk>0)walk--;const up=walk<=0&&wave>0;if(up)wave--;
+legs[0].rotation.x=k*.6;legs[1].rotation.x=-k*.6;lu.rotation.x=-k*.5;
+ru.rotation.z+=((up?1.55:.14)-ru.rotation.z)*.12;rl.rotation.z+=((up?1.5+Math.sin(t/110)*.45:0)-rl.rotation.z)*.2;
+man.rotation.y+=((walk>0?face*1.1:0)-man.rotation.y)*.1;man.position.y=still?0:Math.sin(t/600)*.05;
+r.render(sc,cam);requestAnimationFrame(f)})();
+}catch(e){c.remove()}
 </script>
 </body>
 </html>
