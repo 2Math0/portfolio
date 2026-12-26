@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thomas Meshail — Flutter Developer</title>
+<meta name="description" content="Flutter developer in Cairo. Four years building production apps for iOS, Android and the web: offline storage, refresh-token auth, release versioning, Arabic right-to-left and accessibility.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Thomas Meshail — Flutter Developer">
+<meta property="og:description" content="Four years building Flutter apps for iOS, Android and the web. Physio, the Ashtar school platform, eGuidance, Indyx, Speed Service and boolean_validation.">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#09090b;--card:#18181b;--fg:#fafafa;--muted:#a1a1aa;--peach:#fafafa;--mint:#d4d4d8;--r:26px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.7 Sora,system-ui,sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}a{color:var(--mint)}a:focus-visible,summary:focus-visible{outline:2px solid var(--peach);outline-offset:3px}
+nav.top{position:sticky;top:12px;z-index:5;width:max-content;margin:12px auto;display:flex;gap:6px;padding:6px;background:var(--card);border-radius:99px}
+nav.top a{padding:4px 16px;border-radius:99px;text-decoration:none;color:var(--fg)}nav.top a.on{background:var(--peach);color:var(--bg)}
+.hero .wrap{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:24px;padding-top:48px}
+h1{font-size:clamp(40px,8vw,72px);line-height:1.02;margin:0;letter-spacing:-.03em}
+.tagline{color:var(--peach)}.where,.meta,.quiet,.note{color:var(--muted);font-size:14px}
+.photo{width:104px;height:104px;object-fit:cover;border-radius:36%;margin-bottom:18px}
+.contact,.links{display:flex;flex-wrap:wrap;gap:8px 18px;padding:0;list-style:none}
+#shape{width:100%;height:400px;touch-action:pan-y;cursor:grab}
+.marquee{overflow:hidden;margin:40px 0;white-space:nowrap;color:var(--muted);font-size:22px}
+.marquee div{display:inline-block;animation:run 30s linear infinite}.marquee span{padding:0 22px}
+.marquee:hover div{animation-play-state:paused}@keyframes run{to{transform:translateX(-50%)}}
+.section-title{font-size:34px;margin:72px 0 24px;scroll-margin-top:80px}
+#work~.work{display:block}section[aria-labelledby=work]{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+#work,.work:nth-of-type(-n+2){grid-column:1/-1}
+.work{background:var(--card);border-radius:var(--r);padding:28px;min-width:0}
+.work h3{margin:0;color:var(--peach);font-size:18px}.lead{font-size:22px;line-height:1.35;margin:8px 0;font-weight:600}
+summary{cursor:pointer;color:var(--mint)}
+.shots{display:flex;gap:14px;overflow-x:auto}.shots img{height:340px;width:auto;border-radius:20px}
+.posts{list-style:none;padding:0}.posts li{background:var(--card);border-radius:var(--r);padding:16px 24px;margin-bottom:10px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.skills{display:grid;grid-template-columns:220px 1fr;gap:14px 20px}.skills dt{color:var(--peach)}.skills dd{margin:0}
+footer{margin-top:64px;padding-bottom:40px}
+.in{animation:in .6s cubic-bezier(.2,.8,.2,1) both}@keyframes in{from{opacity:0;transform:translateY(28px) scale(.97)}}
+@media(max-width:700px){.hero .wrap,.skills,section[aria-labelledby=work]{grid-template-columns:1fr}#shape{height:300px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.marquee div,.in{animation:none}.marquee{white-space:normal}}
+.steps{list-style:none;padding:0;margin:0}.steps li{position:relative;padding:0 0 28px 34px}
+.steps li:before{content:"";position:absolute;left:0;top:6px;width:14px;height:14px;border-radius:5px;background:var(--line,#27272a)}
+.steps li:after{content:"";position:absolute;left:6px;top:24px;bottom:2px;width:2px;background:#27272a}.steps li:last-child:after{display:none}
+.steps li.in:before{background:var(--peach)}.steps b{display:block;color:var(--mint)}
+.hero h1,.hero .tagline,.hero .contact,.hero .intro{animation:in .7s both}.hero .tagline{animation-delay:.1s}.hero .intro{animation-delay:.2s}.hero .contact{animation-delay:.3s}
+#ring{position:fixed;left:0;top:0;width:32px;height:32px;margin:-16px;border:2px solid var(--mint);border-radius:12px;pointer-events:none;z-index:9;opacity:0;transition:width .2s,height .2s,margin .2s}
+#ring.big{width:52px;height:52px;margin:-26px;border-color:var(--peach)}
+.contact a,.links a{display:inline-block;padding:6px 0}summary{padding:6px 0}
+@media(prefers-reduced-motion:reduce){.hero *{animation:none!important}#ring{display:none}}
+.chips{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:10px;margin:0 0 28px}
+.chips li{display:flex;align-items:center;gap:10px;background:#18181b;border:1px solid #27272a;border-radius:14px;padding:6px 14px 6px 6px}
+.chips img{background:#fafafa;border-radius:9px;padding:3px}
+.about{text-align:center;margin-top:64px}.about img{width:min(280px,70%)}
+</style>
+<link rel="canonical" href="https://2math0.github.io/portoflio/">
+<meta property="og:url" content="https://2math0.github.io/portoflio/">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Thomas Meshail", "jobTitle": "Flutter Developer", "email": "thomas.meshail@gmail.com", "url": "https://2math0.github.io/portoflio/", "address": {"@type": "PostalAddress", "addressLocality": "Cairo", "addressCountry": "EG"}, "knowsAbout": ["Flutter", "Dart", "NestJS", "Arabic right-to-left", "Accessibility"], "sameAs": ["https://github.com/2Math0", "https://www.linkedin.com/in/thomas-meshail/", "https://pub.dev/packages/boolean_validation"]}</script>
+<meta property="og:image" content="https://2math0.github.io/portoflio/images/photo.webp">
+<style>.wrap{max-width:900px}.hero .wrap{display:block;padding-top:48px}.hero{min-height:80vh}
+.role{font-size:22px;margin:8px 0}.cta{display:flex;flex-wrap:wrap;gap:10px}.btn{background:#fafafa;color:#09090b;border-radius:14px;padding:10px 20px;text-decoration:none;font-weight:600}.btn.alt{background:#27272a;color:#fafafa}
+.stats{display:flex;flex-wrap:wrap;gap:28px;list-style:none;padding:0;color:#a1a1aa;font-size:13px}.stats b{display:block;font-size:30px;color:#fafafa}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}.card{background:#18181b;border-radius:26px;padding:22px;min-width:0;overflow-wrap:anywhere}.card h3{margin:0}.card img{width:100%;border-radius:14px}
+section[aria-labelledby=work]{display:block}.work{margin-bottom:16px}
+.ic{width:28px;height:28px;fill:none;stroke:#fafafa;stroke-width:1.8;stroke-linejoin:round;margin-right:12px;vertical-align:-4px}
+h2.in .ic path{stroke-dasharray:120;animation:draw 1.2s both}@keyframes draw{from{stroke-dashoffset:120}}
+#load{position:fixed;top:0;left:0;right:0;height:3px;background:#fafafa;transform-origin:left;transform:scaleX(0);z-index:10}
+#me{position:fixed;bottom:0;left:calc(100vw - 210px);width:190px;height:290px;z-index:6;cursor:pointer;transition:left 1.3s linear}
+.sit{display:block;width:min(260px,70%);margin:24px auto}main{padding-bottom:200px}
+@media(max-width:700px){#me{width:84px;height:128px;left:calc(100vw - 92px)}nav.top{gap:0}nav.top a{padding:4px 8px;font-size:13px}}
+</style>
+</head>
+<body>
+<div id="load"></div>
+<header class="hero" data-side="r"><div class="wrap">
+<img class="photo" src="images/photo.webp" alt="Thomas Meshail">
+<p class="tagline">Open to full-time roles and freelance projects</p>
+<h1>Thomas Meshail</h1><p class="role">Flutter developer in Cairo building mobile and web apps</p>
+<p class="intro">I handle the parts that do not show in a demo: offline storage, auth, release versioning, Arabic right-to-left layout and screen reader support. I’m currently learning backend and AI engineering.</p>
+<p class="cta"><a class="btn" href="mailto:thomas.meshail@gmail.com?subject=Project%20or%20role">Email me</a><a class="btn alt" href="https://www.linkedin.com/in/thomas-meshail/">LinkedIn</a><a class="btn alt" href="https://github.com/2Math0">GitHub</a></p>
+<ul class="stats"><li><b>15,000</b>daily users on NIS, a platform I work on</li><li><b>1M+</b>installs of its Android app</li><li><b>731</b>tests in my product, Physio</li></ul></div></header>
+<nav class="top" aria-label="Sections"><a href="#services">Services</a><a href="#work">Work</a><a href="#path">Path</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<main>
+<section class="wrap" aria-labelledby="services" data-side="l"><h2 class="section-title" id="services"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>What I can do for you</h2><div class="grid"><div class="card"><h3>Mobile and web apps</h3><p>Flutter apps for iOS, Android and the web from one codebase.</p></div><div class="card"><h3>APIs and auth</h3><p>REST APIs with NestJS, Prisma and Postgres, with refresh-token sign-in.</p></div><div class="card"><h3>Arabic and accessibility</h3><p>Right-to-left layouts, Arabic search and screen reader support.</p></div></div></section>
+<section class="wrap" aria-labelledby="work" data-side="r"><h2 class="section-title" id="work"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v13H3zM8 7V4h8v3"/></svg>Selected work</h2><article class="work">
+      <h3>Physio</h3>
+      <p class="meta">Own product · home-visit physiotherapy marketplace · 2026 – present</p>
+      <p class="lead">A physiotherapy marketplace I’m building as my own product, with 731 tests</p>
+<details><summary>What I built</summary><p>
+        A home-visit physiotherapy marketplace for Cairo and Giza, built as my own product.
+        Flutter app for iOS, Android and web on Riverpod and go_router, with a NestJS, Prisma and
+        Postgres API. Patients book verified therapists, therapists run requests and schedules,
+        admins verify therapists and manage bookings, payments and commissions. Arabic (Egyptian)
+        is the default locale with English alongside, and email OTP sign-in issues a JWT with
+        rotating refresh tokens and reuse detection.
+      </p>
+      <p class="note">Pre-launch and in staging: APKs built, API on Neon, admin dashboard on Vercel,
+        launch gated on setup rather than features. 614 Flutter tests and 117 backend tests. No public
+        link yet.</p></details>
+    </article><article class="work">
+      <h3>Ashtar</h3>
+      <p class="meta">Flutter Developer · Jul 2024 – present · Cairo, Egypt</p>
+      <p class="lead">A school platform used by 15,000 people a day</p>
+<details><summary>What I built</summary><p>
+        One employer, three products. NIS is a multi-tenant school platform used by 15,000 people a
+        day, with ten roles from student to academic dean across every branch, on Flutter Web,
+        Android and iOS; the Android build is past one million installs. Apts is a real estate
+        rental platform with five user types. Most of what I built is the layer under the features:
+        a connectivity module that detects connection state, JWT and refresh-token handling in the
+        network layer, a logging singleton, a custom iframe widget for Flutter Web, web release
+        versioning with cache invalidation, and crash reporting, where I compared Crashlytics with
+        Sentry and we shipped Sentry.
+      </p></details>
+      <ul class="links">
+        <li><a href="https://apps.apple.com/eg/app/ashtar-%D8%A3%D8%B4%D8%B7%D8%B1/id1506256113" target="_blank" rel="noopener">App Store</a></li>
+        <li><a href="https://play.google.com/store/apps/details?id=uk.devwork.pathfinder&amp;hl=en&amp;pli=1" target="_blank" rel="noopener">Google Play</a></li>
+      </ul>
+      <div class="shots">
+        <img src="images/ashtar-1.webp" width="405" height="720" loading="lazy" alt="Ashtar student home screen, in Arabic, with teacher cards and enrolled courses">
+        <img src="images/ashtar-2.webp" width="405" height="720" loading="lazy" alt="Ashtar course grid with subject progress">
+      </div>
+    </article><article class="work">
+      <h3>eGuidance</h3>
+      <p class="meta">Flutter Web, Firebase · Sohag University</p>
+      <p class="lead">Learning that works with a screen reader</p>
+<details><summary>What I built</summary><p>
+        A bilingual learning platform for visually impaired students: sections, units and lessons,
+        exams with progress tracking, teacher editors, audio lessons and Excel import, in Arabic and
+        English. Accessibility is the point of the product: VoiceOver and NVDA semantics, managed
+        focus order, and an accessibility settings screen.
+      </p></details>
+      <ul class="links">
+        <li><a href="https://first-mo-project.web.app/introSlider" target="_blank" rel="noopener">Live demo</a></li>
+      </ul>
+    </article><article class="work">
+      <h3>Indyx</h3>
+      <p class="meta">Flutter desktop and web · Jul 2026 – present</p>
+      <p class="lead">A library that works with no internet</p>
+<details><summary>What I built</summary><p>
+        A church library manager that works with no connection: encrypted SQLite storage,
+        role-based access, Arabic normalization, and letterfold search that finds a book when the
+        spelling differs. Import and export, in Arabic and English.
+      </p></details>
+      <ul class="links">
+        <li><a href="https://library-guru-web.vercel.app/" target="_blank" rel="noopener">Live demo</a></li>
+      </ul>
+    </article><article class="work">
+      <h3>Speed Service</h3>
+      <p class="meta">Client app for Glow Technology Solutions · Flutter</p>
+      <p class="lead">Live mechanic tracking, shipped to the App Store</p>
+<details><summary>What I built</summary><p>
+        An on-site auto repair app built for Glow Technology Solutions through direct client
+        meetings: Google Maps mechanic tracking, live updates, payments and subscriptions, and Hive
+        caching so repeated network calls do not happen. Shipped to the App Store.
+      </p></details>
+      <ul class="links">
+        <li><a href="https://apps.apple.com/eg/app/speed-service/id6738105803" target="_blank" rel="noopener">App Store</a></li>
+        <li><a href="https://glow.net.sa/en/projects/speed-service" target="_blank" rel="noopener">Case study</a></li>
+      </ul>
+    </article><article class="work">
+      <h3>boolean_validation</h3>
+      <p class="meta">Flutter package on pub.dev</p>
+      <p class="lead">My form validation package on pub.dev</p>
+<details><summary>What I built</summary><p>
+        Form validation with localized messages, published as an installable package. The test suite
+        covers every validator.
+      </p></details>
+      <ul class="links">
+        <li><a href="https://pub.dev/packages/boolean_validation" target="_blank" rel="noopener">pub.dev</a></li>
+        <li><a href="https://github.com/2Math0/boolean_validation" target="_blank" rel="noopener">Source</a></li>
+        <li><a href="https://medium.com/@thomas.meshail/stop-writing-boring-form-validation-heres-boolean-validation-ed3929e80ebf" target="_blank" rel="noopener">Written up on Medium</a></li>
+      </ul>
+    </article></section>
+<section class="wrap" aria-labelledby="open" data-side="l"><h2 class="section-title" id="open"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6 2 12l6 6M16 6l6 6-6 6"/></svg>Open source</h2><div class="grid"><div class="card"><h3>universal_viewer</h3><p>A Flutter package that shows websites, documents, video and images on web and mobile.</p><img src="images/projects/universal_viewer.webp" alt="universal_viewer screenshot" loading="lazy" onerror="this.remove()"><a href="https://github.com/2Math0/universal_viewer">View code on GitHub</a></div><div class="card"><h3>paste_anything_editor</h3><p>Paste rich content from Word, Excel and web pages without losing formatting.</p><img src="images/projects/paste_anything.webp" alt="paste_anything_editor screenshot" loading="lazy" onerror="this.remove()"><a href="https://github.com/2Math0/paste_anything_editor">View code on GitHub</a></div><div class="card"><h3>logger_package</h3><p>Structured logging for Flutter with tags for filtering.</p><img src="images/projects/logger.webp" alt="logger_package screenshot" loading="lazy" onerror="this.remove()"><a href="https://github.com/2Math0/logger_package">View code on GitHub</a></div></div></section>
+<section data-side="r" class="wrap" aria-labelledby="path"><h2 class="section-title" id="path"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19a2 2 0 1 0 .1 0M19 5a2 2 0 1 0 .1 0M7 19h10a3 3 0 0 0 0-6H8a3 3 0 0 1 0-6h9"/></svg>Path</h2><ol class="steps"><li><b>2018</b><span>Started coding</span></li><li><b>2020</b><span>Started with Flutter</span></li><li><b>Jul 2024</b><span>Joined Ashtar as Flutter Developer</span></li><li><b>2026</b><span>Started building Physio and Indyx</span></li><li><b>Now</b><span>Learning backend and AI engineering</span></li></ol></section>
+<section data-side="l" class="wrap" aria-labelledby="writing">
+    <h2 class="section-title" id="writing"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4-1L19 8l-3-3L5 16z"/></svg>Writing</h2>
+    <ul class="posts">
+      <li>
+        <a href="https://medium.com/@thomas.meshail/understanding-flutter-web-versioning-and-cache-management-e8334b1b9acf" target="_blank" rel="noopener">
+          Understanding Flutter Web Versioning and Cache Management
+        </a>
+        <span class="quiet">Nov 2024</span>
+      </li>
+      <li>
+        <a href="https://medium.com/@thomas.meshail/stop-writing-boring-form-validation-heres-boolean-validation-ed3929e80ebf" target="_blank" rel="noopener">
+          Stop Writing Boring Form Validation — Here&rsquo;s boolean_validation
+        </a>
+        <span class="quiet">Medium</span>
+      </li>
+    </ul>
+  </section>
+<section data-side="r" class="wrap" aria-labelledby="skills">
+    <h2 class="section-title" id="skills"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5zM3 13l9 5 9-5"/></svg>Skills</h2>
+    <ul class="chips"><li><img src="images/icons/flutter.svg" alt="" width="26" height="26">Flutter</li><li><img src="images/icons/dart.svg" alt="" width="26" height="26">Dart</li><li><img src="images/icons/typescript.svg" alt="" width="26" height="26">TypeScript</li><li><img src="images/icons/nestjs.svg" alt="" width="26" height="26">NestJS</li><li><img src="images/icons/prisma.svg" alt="" width="26" height="26">Prisma</li><li><img src="images/icons/postgresql.svg" alt="" width="26" height="26">PostgreSQL</li><li><img src="images/icons/firebase.svg" alt="" width="26" height="26">Firebase</li><li><img src="images/icons/supabase.svg" alt="" width="26" height="26">Supabase</li><li><img src="images/icons/mongodb.svg" alt="" width="26" height="26">MongoDB</li><li><img src="images/icons/sqlite.svg" alt="" width="26" height="26">SQLite</li><li><img src="images/icons/python.svg" alt="" width="26" height="26">Python</li><li><img src="images/icons/graphql.svg" alt="" width="26" height="26">GraphQL</li><li><img src="images/icons/amazonwebservices.svg" alt="" width="26" height="26">AWS</li><li><img src="images/icons/sentry.svg" alt="" width="26" height="26">Sentry</li><li><img src="images/icons/vercel.svg" alt="" width="26" height="26">Vercel</li></ul>
+    <dl class="skills">
+      <dt>Flutter and Dart</dt>
+      <dd>iOS, Android, Flutter Web, desktop; Bloc/Cubit, Riverpod, GetX; clean architecture, MVVM.</dd>
+      <dt>Backend and data</dt>
+      <dd>REST and GraphQL APIs, WebSockets; Firebase (Auth, Firestore, Remote Config, FCM), Supabase,
+        Postgres, SQL, MongoDB, Hive, SQLite; Python and Flask; refresh-token auth.</dd>
+      <dt>Server side</dt>
+      <dd>TypeScript, NestJS, Prisma.</dd>
+      <dt>Tooling</dt>
+      <dd>go_router, Sentry, encrypted SQLite, Neon, Vercel.</dd>
+      <dt>Payments</dt>
+      <dd>Paymob, Stripe, Razorpay.</dd>
+      <dt>Cloud and delivery</dt>
+      <dd>AWS (S3, Lambda, DynamoDB, EC2, IAM, CloudWatch), CI/CD, unit, widget and integration testing.</dd>
+      <dt>Arabic and accessibility</dt>
+      <dd>RTL layout, Arabic normalization and search, screen reader semantics, focus order.</dd>
+    </dl>
+  </section>
+<section class="wrap" aria-labelledby="contact" data-side="l"><h2 class="section-title" id="contact"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg>Hire me</h2><p>Tell me about the role or the app you need.</p><p class="cta"><a class="btn" href="mailto:thomas.meshail@gmail.com">thomas.meshail@gmail.com</a></p><img class="sit" src="images/sitting.webp" alt="Thomas sitting cross-legged, smiling" loading="lazy"></section>
+</main>
+<canvas id="me" aria-hidden="true"></canvas><div id="ring" aria-hidden="true"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const rv=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rv.unobserve(e.target)}}));
+document.querySelectorAll('.work,.steps li,h2,.card').forEach(x=>rv.observe(x));
+const bar=document.getElementById('load');addEventListener('scroll',()=>bar.style.transform=`scaleX(${scrollY/(document.documentElement.scrollHeight-innerHeight)})`,{passive:true});
+if(matchMedia('(pointer:fine)').matches){const o=document.getElementById('ring');addEventListener('pointermove',e=>{o.style.opacity=1;o.style.transform=`translate(${e.clientX}px,${e.clientY}px)`})}
+const c=document.getElementById('me');
+if(!window.THREE)c.remove();else try{
+const r=new THREE.WebGLRenderer({canvas:c,alpha:true,antialias:true});r.setPixelRatio(Math.min(devicePixelRatio,2));
+const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(30,c.clientWidth/c.clientHeight,.1,60);cam.position.set(0,-.7,13.5);r.setSize(c.clientWidth,c.clientHeight,false);
+sc.add(new THREE.HemisphereLight(0xffffff,0x444455,1));const dl=new THREE.DirectionalLight(0xffffff,.6);dl.position.set(3,4,6);sc.add(dl);
+const man=new THREE.Group();sc.add(man);
+const add=(g,col,x,y,z,p=man)=>{const m=new THREE.Mesh(g,new THREE.MeshStandardMaterial({color:col,flatShading:true,roughness:.85}));m.position.set(x,y,z);p.add(m);return m};
+const box=(w,h,d)=>new THREE.BoxGeometry(w,h,d),cyl=(a,b,h,n=5)=>new THREE.CylinderGeometry(a,b,h,n);
+const SKIN=0xc99070,SHIRT=0x553222,FOLD=0x6a402c,HAIR=0x1e1714,STUB=0x6b4a3b,DARK=0x111113,PANT=0xa89c8a;
+add(cyl(1.05,.82,2.1,6),SHIRT,0,-1.3,0).scale.z=.6;
+add(cyl(.28,.32,.6,6),SKIN,0,-.1,0);
+[-1,1].forEach(s=>{add(box(.55,.2,.12),FOLD,s*.3,-.34,.52).rotation.z=-s*.55;add(box(.55,.45,.1),FOLD,s*.42,-.95,.55);add(box(.09,.09,.06),DARK,s*.42,-.82,.62)});
+[-.6,-1.1,-1.6,-2.1].forEach(y=>add(box(.09,.09,.06),DARK,0,y,.6));
+const legs=[-1,1].map(s=>{const g=new THREE.Group();g.position.set(s*.42,-2.35,0);man.add(g);add(cyl(.36,.24,1.7),PANT,0,-.8,0,g);add(box(.46,.28,.75),0xf1f1ee,0,-1.75,.15,g);return g});
+const head=new THREE.Group();head.position.y=.95;man.add(head);
+const P=(pts,col,z=1)=>{const m=add(new THREE.LatheGeometry(pts.map(a=>new THREE.Vector2(a[0],a[1])),8,Math.PI/8),col,0,0,0,head);m.scale.z=z;return m};
+P([[0,-.9],[.36,-.82],[.66,-.45]],STUB,.9);
+P([[.66,-.45],[.74,.05],[.72,.45],[.56,.82],[0,.93]],SKIN,.9);
+add(new THREE.SphereGeometry(.77,7,3,0,Math.PI*2,0,1.15),HAIR,0,.24,-.04,head);
+add(box(1.2,.75,.25),HAIR,0,.2,-.6,head);
+add(new THREE.ConeGeometry(.13,.38,4),SKIN,0,-.08,.72,head);
+add(box(.36,.07,.05),0x8d4f47,0,-.42,.68,head);
+add(box(.5,.09,.05),STUB,0,-.31,.69,head);
+[-1,1].forEach(s=>{const f=add(new THREE.TorusGeometry(.24,.035,3,6),DARK,s*.29,.1,.73,head);f.scale.y=.88;add(box(.09,.08,.04),DARK,s*.29,.1,.68,head);add(box(.36,.08,.08),HAIR,s*.29,.42,.68,head);add(box(.04,.05,.65),DARK,s*.57,.14,.4,head);add(new THREE.OctahedronGeometry(.17),SKIN,s*.75,0,0,head)});
+add(box(.12,.04,.04),DARK,0,.16,.75,head);
+const arm=s=>{const u=new THREE.Group();u.position.set(s*.98,-.5,0);man.add(u);add(cyl(.3,.23,1.05),SHIRT,0,-.45,0,u);const l=new THREE.Group();l.position.y=-.95;u.add(l);add(cyl(.24,.2,.65),SHIRT,0,-.25,0,l);add(cyl(.15,.12,.4),SKIN,0,-.72,0,l);if(s<0)add(box(.34,.2,.34),DARK,0,-.78,0,l);add(new THREE.OctahedronGeometry(.23),SKIN,0,-1.07,0,l);return[u,l]};
+const [lu]=arm(-1),[ru,rl]=arm(1);lu.rotation.z=-.14;
+let wave=220,walk=0,face=0;
+c.onclick=()=>wave=160;
+const spots=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const left=e.target.dataset.side==='l';
+const to=left?8:innerWidth-c.clientWidth-20;const from=c.getBoundingClientRect().left;
+if(Math.abs(to-from)>20){c.style.left=to+'px';if(!still){walk=80;face=to>from?1:-1}}wave=200}),{rootMargin:'-45% 0px -45% 0px'});
+document.querySelectorAll('[data-side]').forEach(x=>spots.observe(x));
+(function f(t=0){const k=walk>0?Math.sin(t/90):0;if(walk>0)walk--;const up=walk<=0&&wave>0;if(up)wave--;
+legs[0].rotation.x=k*.6;legs[1].rotation.x=-k*.6;lu.rotation.x=-k*.5;
+ru.rotation.z+=((up?1.55:.14)-ru.rotation.z)*.12;rl.rotation.z+=((up?1.5+Math.sin(t/110)*.45:0)-rl.rotation.z)*.2;
+man.rotation.y+=((walk>0?face*1.1:0)-man.rotation.y)*.1;man.position.y=still?0:Math.sin(t/600)*.05;
+r.render(sc,cam);requestAnimationFrame(f)})();
+}catch(e){c.remove()}
+</script>
+</body>
+</html>
